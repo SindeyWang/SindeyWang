@@ -1,10 +1,10 @@
-# Kongxin Wang · 王孔鑫
+# Kongxin Wang
 
 **Financial Mathematics & Data Analytics**
 
 **Quantitative thinking · Operational context · Social innovation**
 
-[Website](https://kongxinwang.com/) · [Work](https://kongxinwang.com/projects.html) · [CV](https://kongxinwang.com/cv.html) · [LinkedIn](https://www.linkedin.com/in/wangkongxin/) · [Email](mailto:Kongxin.Wang23@student.xjtlu.edu.cn)
+[Website](https://kongxinwang.com/) · [Work](https://kongxinwang.com/projects.html) · [CV](https://kongxinwang.com/cv.html) · [LinkedIn](https://www.linkedin.com/in/wangkongxin/) · [Email](mailto:kongxinwang23@gmail.com)
 
 ---
 
@@ -12,9 +12,8 @@ I'm **Kongxin Wang**, a Financial Mathematics undergraduate at **Xi’an Jiaoton
 
 My interests sit between numbers and people: understanding a business question, making the data clearer, and turning analysis into something useful. My experience spans e-commerce operations, healthcare programme data, financial forecasting and community projects.
 
-这里记录我的一些实践与探索：用清晰的分析理解问题，也关注数据背后的业务与人。
 
-## Experience, in context
+## Experiences
 
 | Where | What I worked on |
 | :--- | :--- |
@@ -66,19 +65,10 @@ These experiences are part of the same interest: making complex ideas more appro
 
 **Python · Financial modelling · Data analysis · Data visualisation · Operating dashboards · Project coordination**
 
-<details>
-<summary><strong>中文简介</strong></summary>
-
-我是王孔鑫，西交利物浦大学金融数学本科生（2023–2027）。我关注金融与商业分析，也关心分析如何在真实业务和人与人的协作中发挥作用。
-
-我曾在飞利浦中国参与电商、全国分销管理与销售运营相关工作，在辉瑞中国参与患者项目数据整理与看板维护。公开作品包括财务预测、塞浦路斯心理健康推广，以及 HeXie Mindset 测量研究。
-
-技术是工具，理解问题、认真做事和与人协作同样重要。更完整的经历与中英文简历，请见[我的个人网站](https://kongxinwang.com/)。
-
 </details>
 
 ---
 
 **Clear evidence. Useful analysis.**
 
-Open to thoughtful conversations on analytics, operations and social innovation. [Say hello →](mailto:Kongxin.Wang23@student.xjtlu.edu.cn)
+Open to thoughtful conversations on analytics, operations and social innovation. [Say hello →](mailto:kongxinwang23@gmail.com)
