@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
-  <img src="assets/profile-header.svg" alt="Kongxin Wang · 王孔鑫 — Financial Mathematics & Data Analytics" width="100%">
-</picture>
+# Kongxin Wang · 王孔鑫
+
+**Financial Mathematics & Data Analytics**
 
 **Quantitative thinking · Operational context · Social innovation**
 
