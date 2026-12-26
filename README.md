@@ -4,7 +4,7 @@
 
 **Quantitative thinking · Operational context · Social innovation**
 
-[Personal website](https://kongxinwang.com/) · [Selected work](https://kongxinwang.com/projects.html) · [Résumé / 简历](https://kongxinwang.com/cv.html) · [LinkedIn](https://www.linkedin.com/in/wangkongxin/) · [Email](mailto:Kongxin.Wang23@student.xjtlu.edu.cn)
+[Website](https://kongxinwang.com/) · [Work](https://kongxinwang.com/projects.html) · [CV](https://kongxinwang.com/cv.html) · [LinkedIn](https://www.linkedin.com/in/wangkongxin/) · [Email](mailto:Kongxin.Wang23@student.xjtlu.edu.cn)
 
 ---
 
